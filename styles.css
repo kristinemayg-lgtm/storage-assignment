@@ -1,0 +1,67 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #45857b;
+    margin: 0;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+#username {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #258743;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+#username:focus {
+    border-color: #367d4a;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+#save-btn {
+    background-color: #105d2a;
+    color: white;
+}
+
+#save-btn:hover {
+    background-color: #66baaf;
+    transform: scale(1.05);
+}
+
+#clear-btn {
+    background-color: #375743;
+    color: white;
+}
+
+#clear-btn:hover {
+    background-color: #4e8180;
+    transform: scale(1.05);
+}
+
+#display-name {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #0c6332;
+    font-family: 'Courier New', Courier, monospace;
+}
